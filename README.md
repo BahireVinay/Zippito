@@ -3,7 +3,7 @@
 - 12 answers with queries: `analysis/answers.md`
 - SQL: `sql/` (01 clean, 03 model, 02 questions)
 - Cleaned data: `data/orders_clean.csv.gz`
-- Dashboard: `dashboard/app.py`
+- Dashboard:(https://zippito-ywd3izdjw77icc5ymzyepc.streamlit.app/)
 
 ## Run
     pip install -r requirements.txt -r dashboard/requirements.txt
@@ -18,5 +18,3 @@
 
 Check the dataset sharing rules before publishing data files.
 
-## Ask the data (optional)
-Add `ANTHROPIC_API_KEY` in the Streamlit app secrets. Never commit the key. Each question is a paid API call.
